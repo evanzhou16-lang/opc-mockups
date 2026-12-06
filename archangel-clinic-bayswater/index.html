@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archangel Clinic – concept homepage (unofficial)</title>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="description" content="Unofficial concept homepage for Archangel Clinic. Not affiliated. Not the business's real website.">
+<meta name="theme-color" content="#3a4f6e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#3a4f6e;--accent:#c3d1e6;--bg:#f5f7fb;--surface:#ffffff;--ink:#151e2e;
+  --on-primary:#ffffff;--muted:color-mix(in srgb,var(--ink) 62%,var(--bg));
+  --line:color-mix(in srgb,var(--ink) 12%,var(--bg));
+  --soft:color-mix(in srgb,var(--accent) 22%,var(--bg));
+  --font-h:'Newsreader',Georgia,'Times New Roman',serif;
+  --font-b:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --hw:500;--radius:18px;--banner-h:46px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{font-family:var(--font-b);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font-h);font-weight:var(--hw);line-height:1.12;letter-spacing:-.01em}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--primary)}
+
+/* concept banner: always visible, not dismissible */
+.top{position:sticky;top:0;z-index:100}
+.concept{min-height:var(--banner-h);background:#14110f;color:#fff;font-size:.78rem;line-height:1.35;display:flex;align-items:center;justify-content:center;gap:.6rem;padding:.4rem 14px;text-align:center;border-bottom:2px solid var(--accent)}
+.concept b{background:var(--accent);color:#14110f;border-radius:99px;padding:.1rem .55rem;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.concept a{color:#fff;opacity:.8;white-space:nowrap}
+.reg{display:grid;gap:12px}
+.reg-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;display:flex;flex-direction:column;gap:.15rem}
+.reg-card b{font-family:var(--font-h);font-weight:var(--hw);font-size:1.15rem}
+.reg-card span{font-size:.88rem;color:var(--muted)}
+.reg-card em{font-style:normal;font-size:.88rem;color:var(--primary);font-weight:600;letter-spacing:.02em}
+@media(min-width:700px){.reg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.reg{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:759px){.concept{font-size:.72rem;padding:.45rem 12px}.concept b,.concept a{display:none}}
+
+header.nav{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.wordmark{font-family:var(--font-h);font-weight:var(--hw);font-size:1.45rem;text-decoration:none;color:var(--primary);letter-spacing:-.01em}
+.wordmark small{display:block;font-family:var(--font-b);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:-2px}
+.wordmark img{height:38px;width:auto}
+nav ul{display:none;list-style:none;gap:1.8rem;font-size:.92rem;font-weight:500}
+nav a{text-decoration:none}
+nav ul a:hover{color:var(--primary)}
+.menu-btn{background:none;border:1px solid var(--line);border-radius:99px;padding:.45rem .95rem;font:inherit;font-size:.85rem;color:var(--ink);cursor:pointer}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:.95rem 20px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+
+.btn{font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:var(--on-primary);padding:.95rem 1.6rem;border-radius:99px;font-weight:600;text-decoration:none;font-size:.98rem;border:1.5px solid var(--primary);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px -10px var(--primary)}
+.btn.ghost{background:transparent;color:var(--primary)}
+.btn.sm{padding:.6rem 1.15rem;font-size:.88rem}
+
+.hero{padding:44px 0 56px;overflow:hidden}
+.hero .wrap{display:grid;gap:40px}
+.hero h1{font-size:clamp(2.35rem,9vw,4.4rem);margin:.7rem 0 1rem}
+.hero h1 em{font-style:italic;color:var(--primary)}
+.hero p.sub{font-size:1.08rem;color:var(--muted);max-width:34rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-meta{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;font-size:.86rem;color:var(--muted)}
+.hero-meta span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:.5rem;vertical-align:middle}
+.arch{border-radius:999px 999px var(--radius) var(--radius);overflow:hidden;background:var(--soft);aspect-ratio:4/5;max-width:440px;width:100%;margin-inline:auto;position:relative;box-shadow:0 30px 60px -35px color-mix(in srgb,var(--primary) 70%,transparent)}
+.arch svg,.arch img{width:100%;height:100%;object-fit:cover}
+
+section{padding:64px 0}
+.sec-head{max-width:36rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.9rem,6vw,2.9rem);margin:.5rem 0 .6rem}
+.sec-head p{color:var(--muted)}
+
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--font-h);font-size:1.7rem;color:var(--accent);display:block;margin-bottom:.2rem}
+.step h3{font-size:1.25rem;margin-bottom:.3rem}
+.step p{font-size:.93rem;color:var(--muted)}
+
+.cats{display:grid;gap:22px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem}
+.cat h3{font-size:1.5rem;margin-bottom:.2rem;color:var(--primary)}
+.cat .cat-note{font-size:.88rem;color:var(--muted);margin-bottom:.6rem}
+.item{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:.95rem 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.item h4{font-size:1rem;font-weight:600}
+.item .price{font-weight:600;color:var(--primary);white-space:nowrap}
+.item .price.tbc{color:var(--muted);font-weight:500}
+.item p{grid-column:1/-1;font-size:.88rem;color:var(--muted)}
+.item .dur{font-weight:400;color:var(--muted);font-size:.84rem;margin-left:.4rem}
+.price-note{font-size:.82rem;color:var(--muted);margin-top:1.2rem}
+
+.about{background:var(--soft)}
+.about .wrap{display:grid;gap:28px}
+.about p{font-size:1.08rem;max-width:40rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.chip{border:1px solid color-mix(in srgb,var(--primary) 30%,transparent);border-radius:99px;padding:.3rem .9rem;font-size:.84rem;color:var(--primary);background:color-mix(in srgb,var(--surface) 70%,transparent)}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery figure{border-radius:14px;overflow:hidden;background:var(--soft);aspect-ratio:1}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{display:none}
+
+.visit{display:grid;gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem}
+.card h3{font-size:1.4rem;margin-bottom:.8rem}
+table.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.5rem 0;border-top:1px solid var(--line)}
+.hours tr:first-child td{border-top:0}
+.hours td:last-child{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--primary);font-weight:600}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500;font-size:.78rem;color:var(--muted)}
+.contact-list{list-style:none;display:grid;gap:.55rem;font-size:.95rem}
+.contact-list a{color:var(--primary);font-weight:500}
+.hint{font-size:.8rem;color:var(--muted);margin-top:.9rem}
+
+.book-band{background:var(--primary);color:var(--on-primary);text-align:center;border-radius:calc(var(--radius) + 6px);padding:3rem 1.4rem}
+.book-band h2{font-size:clamp(1.8rem,6vw,2.7rem);margin-bottom:.6rem}
+.book-band p{opacity:.85;max-width:30rem;margin:0 auto 1.6rem}
+.book-band .btn{background:var(--accent);border-color:var(--accent);color:#14110f}
+
+footer{padding:40px 0 110px;font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);margin-top:40px}
+footer p+p{margin-top:.6rem}
+footer a{color:var(--primary)}
+
+.sticky-book{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;justify-content:center}
+.sticky-book .btn{width:100%;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+
+/* mock booking panel (concept) */
+.booking{margin-top:22px;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--primary) 35%,var(--line));border-radius:calc(var(--radius) + 4px);padding:1.4rem 1.2rem;box-shadow:0 26px 50px -38px var(--primary)}
+.bk-head{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.bk-head h3{font-size:1.5rem}
+.bk-tag{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;background:var(--soft);color:var(--primary);border-radius:99px;padding:.3rem .8rem}
+.bk-step{margin-top:1.1rem}
+.bk-step>label,.bk-step>.bk-lab{display:block;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:.45rem}
+.booking select{width:100%;font:inherit;font-size:.98rem;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.bk-row{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.3rem;scrollbar-width:thin}
+.bk-day,.bk-slot{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:.55rem .8rem;text-align:center;line-height:1.25;white-space:nowrap}
+.bk-day small{display:block;font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.bk-day b{font-size:1.05rem}
+.bk-day[aria-pressed=true],.bk-slot[aria-pressed=true]{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.bk-day[aria-pressed=true] small{color:inherit;opacity:.8}
+.bk-day:disabled,.bk-slot:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.bk-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:.5rem}
+.bk-sum{margin-top:1.1rem;padding:.9rem 1rem;border-radius:12px;background:var(--soft);font-size:.92rem}
+.booking .btn{margin-top:1rem;width:100%}
+.booking .btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.bk-msg{margin-top:1rem;padding:1rem;border-radius:12px;border:1px dashed var(--primary);font-size:.92rem}
+.bk-msg a{color:var(--primary);font-weight:600}
+.bk-foot{font-size:.78rem;color:var(--muted);margin-top:.8rem}
+@media(min-width:760px){.booking{padding:1.8rem 2rem;max-width:720px}}
+
+@media(min-width:760px){
+  nav ul{display:flex}.menu-btn,.mobile-menu{display:none!important}
+  .hero{padding:72px 0 88px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;gap:64px}
+  .arch{margin:0 0 0 auto}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .cat{padding:1.8rem 1.7rem}
+  .visit{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  .sticky-book{display:none}
+  footer{padding-bottom:50px}
+  section{padding:88px 0}
+  .concept{font-size:.84rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="concept" role="note"><b>Concept</b><span>Unofficial concept by OPC Studio for Archangel Clinic. Not affiliated. Built from public information.</span><a href="mailto:gvvwyc2x@mail.grokbot.com?subject=Concept%20mock-up%20for%20Archangel%20Clinic">Remove / contact</a></div>
+  <header class="nav">
+    <div class="wrap">
+      <a class="wordmark" href="#top">Archangel Clinic<small>Bayswater</small></a>
+      <nav aria-label="Main"><ul><li><a href="#treatments">Services</a></li><li><a href="#about">About</a></li><li><a href="#team">Clinicians</a></li><li><a href="#visit">Hours &amp; location</a></li><li><a class="btn sm" href="#book">Request an appointment</a></li></ul></nav>
+      <button class="menu-btn" aria-expanded="false" aria-controls="mm">Menu</button>
+    </div>
+    <div class="mobile-menu" id="mm"><a href="#treatments">Services</a><a href="#about">About</a><a href="#team">Clinicians</a><a href="#visit">Hours &amp; location</a></div>
+  </header>
+</div>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Dental practice · Bayswater</p>
+      <h1>A dental practice on <em>Westbourne Grove</em></h1>
+      <p class="sub">NHS and private dental care in Bayswater, with implants, Invisalign, CEREC ceramics and gum care.</p>
+      <div class="cta-row"><a class="btn" href="#book">Request an appointment</a><a class="btn ghost" href="#treatments">View treatments</a></div>
+      <div class="hero-meta"><span>Bayswater, W2</span><span>NHS and private</span><span>Several languages spoken</span></div>
+    </div>
+    <div class="arch" aria-hidden="true"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" style="fill:var(--soft)"/>
+<path d="M40,500 V260 A160,160 0 0 1 360,260 V500Z" style="fill:var(--accent);opacity:.45"/>
+<path d="M90,500 V270 A110,110 0 0 1 310,270 V500Z" style="fill:var(--primary);opacity:.92"/>
+<path d="M200,128 C170,100 118,112 118,172 C118,214 134,236 140,276 C146,320 148,372 166,372 C184,372 182,312 200,312 C218,312 216,372 234,372 C252,372 254,320 260,276 C266,236 282,214 282,172 C282,112 230,100 200,128Z" style="fill:var(--surface)"/>
+<path d="M160,150 Q150,168 154,190" fill="none" style="stroke:var(--primary)" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+<circle cx="326" cy="86" r="8" style="fill:var(--primary);opacity:.5"/><circle cx="70" cy="140" r="5" style="fill:var(--primary);opacity:.4"/>
+<circle cx="344" cy="150" r="4" style="fill:var(--accent)"/><path d="M62,226 h14 M69,219 v14" style="stroke:var(--surface)" stroke-width="4" stroke-linecap="round"/>
+</svg></div>
+  </div>
+</section>
+
+<section id="treatments">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Services &amp; fees</p><h2>Services</h2><p>Only the fees the practice lists publicly are shown. Ask the practice for private fees and NHS bands.</p></div>
+    <div class="cats"><div class="cat"><h3>Dental care</h3><div class="item"><h4>NHS check-up and care</h4><p>NHS charges follow the national bands; the practice lists them on its NHS page.</p></div><div class="item"><h4>Dental emergencies</h4><p>Registered patients needing urgent care are seen within 24 hours, according to the practice.</p></div></div><div class="cat"><h3>Orthodontics</h3><div class="item"><h4>Invisalign Go</h4><span class="price">from £2000</span></div><div class="item"><h4>Invisalign Lite</h4><span class="price">from £3000</span></div><div class="item"><h4>Invisalign Comprehensive</h4><span class="price">from £4000</span></div></div><div class="cat"><h3>Restorative</h3><div class="item"><h4>CEREC ceramic restorations</h4><p>Ceramic restorations made with CAD-CAM technology.</p></div></div><div class="cat"><h3>Implants</h3><div class="item"><h4>Dental implants</h4><p>With bone grafting where needed.</p></div></div><div class="cat"><h3>Gum health</h3><div class="item"><h4>Gum health and laser gum therapy</h4></div></div><div class="cat"><h3>Whitening</h3><div class="item"><h4>Teeth whitening</h4></div></div></div>
+    <p class="price-note">Prices shown are as listed publicly at the time of building and may have changed. Fees aren&#x27;t shown for every service: the practice didn&#x27;t list them publicly. Always check with the practice.</p>
+  </div>
+</section>
+<section class="about" id="about"><div class="wrap"><div><p class="eyebrow">About</p><h2 style="font-size:clamp(1.9rem,6vw,2.7rem);margin:.5rem 0 1rem">NHS and private care</h2><p>Archangel Clinic offers NHS dental care and private treatment, including implants, CEREC ceramics, Invisalign, whitening and gum care. Its own website lists staff who speak English, French, Greek, Italian, German, Lithuanian and Russian, and staff who can help in several other languages.</p><div class="chips"><span class="chip">NHS and private</span><span class="chip">Implants</span><span class="chip">CEREC ceramics</span><span class="chip">Invisalign</span><span class="chip">Gum health</span></div></div></div></section><section id="team"><div class="wrap"><div class="sec-head"><p class="eyebrow">Registered clinicians</p><h2>Dentists and their GDC numbers</h2><p>As listed on the practice&#x27;s own home page.</p></div><div class="reg"><div class="reg-card"><b>Archangel de la Valette</b><span>Principal dentist</span><em>GDC 70300</em></div><div class="reg-card"><b>Nathalie Taube-Cegarra</b><em>GDC 150688</em></div><div class="reg-card"><b>Leonidas Augerinos</b><em>GDC 190626</em></div><div class="reg-card"><b>Nida Repciene</b><em>GDC 301297</em></div></div><p class="price-note">Names and registration numbers as shown on the practice&#x27;s own website at the time of building. Check the General Dental Council register before relying on them.</p></div></section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Visit</p><h2>Hours &amp; location</h2></div>
+    <div class="visit">
+      <div class="card"><h3>Opening hours</h3><table class="hours"><tr data-d="mon"><td>Monday</td><td>9:30am–1:00pm, 2:00pm–5:30pm</td></tr><tr data-d="tue"><td>Tuesday</td><td>9:30am–1:00pm, 2:00pm–5:30pm</td></tr><tr data-d="wed"><td>Wednesday</td><td>9:30am–1:00pm, 2:00pm–5:30pm</td></tr><tr data-d="thu"><td>Thursday</td><td>9:30am–1:00pm, 2:00pm–5:30pm</td></tr><tr data-d="fri"><td>Friday</td><td>9:30am–1:00pm, 2:00pm–5:30pm</td></tr><tr data-d="sat"><td>Saturday</td><td>Closed</td></tr><tr data-d="sun"><td>Sunday</td><td>Closed</td></tr></table></div>
+      <div class="card"><h3>Find us</h3><ul class="contact-list"><li>8 Westbourne Grove, Bayswater, London, W2 5RA<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Archangel+Clinic+8+Westbourne+Grove,+Bayswater,+London,+W2+5RA" target="_blank" rel="noopener">Open in Maps →</a></li><li><a href="tel:02072296622">020 7229 6622</a></li><li><a href="mailto:info@archangelclinic.co.uk">info@archangelclinic.co.uk</a></li><li><a href="https://instagram.com/archangeldental" target="_blank" rel="noopener">@archangeldental on Instagram</a></li><li><a href="https://www.archangelclinic.co.uk" target="_blank" rel="noopener">Current website</a></li></ul><p class="hint">Out-of-hours emergencies: the practice directs patients to NHS 111.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Appointments, made simple</p><h2>Request an appointment in under a minute</h2><p>Concept: this is how a clear, calm appointment request could feel for new patients, on any phone.</p></div>
+    <div class="steps">
+      <div class="step"><h3>Choose an appointment</h3><p>Plain-English appointment types, so a new patient knows what to ask for.</p></div>
+      <div class="step"><h3>Pick a time</h3><p>A clear view of the days and times the practice is open, on any phone.</p></div>
+      <div class="step"><h3>Get confirmed</h3><p>A confirmation and reminder from the practice, so fewer missed calls and fewer phone-tag emails.</p></div>
+    </div>
+<div class="booking" id="book" data-hours='{&quot;mon&quot;: [570, 1050], &quot;tue&quot;: [570, 1050], &quot;wed&quot;: [570, 1050], &quot;thu&quot;: [570, 1050], &quot;fri&quot;: [570, 1050], &quot;sat&quot;: null, &quot;sun&quot;: null}'>
+      <div class="bk-head"><h3>Try it: request an appointment with Archangel Clinic</h3><span class="bk-tag">Concept preview · nothing is booked</span></div>
+      <div class="bk-step"><label for="bk-t">1 · Appointment</label><select id="bk-t"><option>NHS check-up and care</option><option>Dental emergencies</option><option>Invisalign Go · from £2000</option><option>Invisalign Lite · from £3000</option><option>Invisalign Comprehensive · from £4000</option><option>CEREC ceramic restorations</option><option>Dental implants</option><option>Gum health and laser gum therapy</option><option>Teeth whitening</option></select></div>
+      <div class="bk-step"><span class="bk-lab">2 · Day</span><div class="bk-row" id="bk-days"></div></div>
+      <div class="bk-step"><span class="bk-lab">3 · Time</span><div class="bk-slots" id="bk-slots"></div></div>
+      <p class="bk-sum" id="bk-sum"></p>
+      <button class="btn" id="bk-go" type="button" disabled>Confirm appointment (concept)</button>
+      <p class="bk-msg" id="bk-msg" hidden><strong>This is a design concept, so nothing has been booked.</strong> To book with Archangel Clinic today, call <a href="tel:02072296622">020 7229 6622</a>.</p>
+      <p class="bk-foot">Times and availability shown are examples for illustration only, not real availability. No details are collected or sent anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap"><div class="book-band"><h2>Ready when you are</h2><p>Choose an appointment type and pick a time that suits you.</p><a class="btn" href="#book">Request an appointment</a></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Unofficial concept by OPC Studio for Archangel Clinic. Not affiliated. Built from public information.</strong></p>
+    <p>This page is a free design concept and is not the website of Archangel Clinic. It was assembled only from information the business has made public (archangelclinic.co.uk). Prices, hours and details may be out of date or incorrect and are not an offer. Logos and names remain the property of their owners. This page is not medical or dental advice; any treatment depends on an assessment by a registered clinician. </p>
+    <p>Want it removed, or want to talk about a real version? <a href="mailto:gvvwyc2x@mail.grokbot.com?subject=Concept%20mock-up%20for%20Archangel%20Clinic">gvvwyc2x@mail.grokbot.com</a> – removed within 24 hours of any request.</p>
+  </div>
+</footer>
+<div class="sticky-book"><a class="btn" href="#book">Request an appointment</a></div>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),m=document.getElementById('mm');
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  var bk=document.getElementById('book');
+  if(bk){
+    var H=JSON.parse(bk.getAttribute('data-hours')),K=['sun','mon','tue','wed','thu','fri','sat'],
+        sel=document.getElementById('bk-t'),dEl=document.getElementById('bk-days'),sEl=document.getElementById('bk-slots'),
+        sum=document.getElementById('bk-sum'),go=document.getElementById('bk-go'),msg=document.getElementById('bk-msg'),
+        st={d:null,t:null,dt:null};
+    function pad(n){return (n<10?'0':'')+n}
+    function hm(m){return pad(Math.floor(m/60))+':'+pad(m%60)}
+    function upd(){
+      var ok=st.d!==null&&st.t!==null;go.disabled=!ok;msg.hidden=true;
+      sum.textContent=ok?sel.options[sel.selectedIndex].text.split(' \u00b7 ')[0]+' \u2013 '+st.dt+' at '+hm(st.t):'Choose a treatment, a day and a time.';
+    }
+    function slots(){
+      sEl.innerHTML='';st.t=null;
+      if(st.d===null){return}
+      var h=H[K[st.d.getDay()]]||null;if(!h){return}
+      var n=0;for(var m=h[0];m<=h[1]-60;m+=30,n++){
+        var b=document.createElement('button');b.type='button';b.className='bk-slot';b.textContent=hm(m);b.setAttribute('aria-pressed','false');
+        if((st.d.getDate()*3+n*7+sel.selectedIndex)%5===0){b.disabled=true}
+        (function(b,m){b.addEventListener('click',function(){
+          [].forEach.call(sEl.children,function(x){x.setAttribute('aria-pressed','false')});
+          b.setAttribute('aria-pressed','true');st.t=m;upd();});})(b,m);
+        sEl.appendChild(b);
+      }
+      upd();
+    }
+    var base=new Date();
+    for(var i=0;i<7;i++){
+      (function(i){
+        var d=new Date(base.getFullYear(),base.getMonth(),base.getDate()+i),b=document.createElement('button');
+        b.type='button';b.className='bk-day';b.setAttribute('aria-pressed','false');
+        b.innerHTML='<small>'+d.toLocaleDateString('en-GB',{weekday:'short'})+'</small><b>'+d.getDate()+'</b>';
+        if(!H[K[d.getDay()]]){b.disabled=true;b.title='Closed'}
+        b.addEventListener('click',function(){
+          [].forEach.call(dEl.children,function(x){x.setAttribute('aria-pressed','false')});
+          b.setAttribute('aria-pressed','true');st.d=d;st.dt=d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});slots();});
+        dEl.appendChild(b);
+      })(i);
+    }
+    sel.addEventListener('change',function(){slots();upd()});
+    go.addEventListener('click',function(){msg.hidden=false;msg.scrollIntoView({block:'nearest',behavior:'smooth'})});
+    upd();
+  }
+
+  var d=new Date().toLocaleDateString('en-GB',{weekday:'short',timeZone:'Europe/London'}).slice(0,3).toLowerCase();
+  var r=document.querySelector('tr[data-d="'+d+'"]');if(r)r.className='today';
+})();
+</script>
+</body>
+</html>
