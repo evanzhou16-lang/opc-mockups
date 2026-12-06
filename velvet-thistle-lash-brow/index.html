@@ -50,7 +50,7 @@ nav ul a:hover{color:var(--primary)}
 .mobile-menu.open{display:block}
 .mobile-menu a{display:block;padding:.95rem 20px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:var(--on-primary);padding:.95rem 1.6rem;border-radius:99px;font-weight:600;text-decoration:none;font-size:.98rem;border:1.5px solid var(--primary);transition:transform .15s,box-shadow .15s}
+.btn{font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--primary);color:var(--on-primary);padding:.95rem 1.6rem;border-radius:99px;font-weight:600;text-decoration:none;font-size:.98rem;border:1.5px solid var(--primary);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px -10px var(--primary)}
 .btn.ghost{background:transparent;color:var(--primary)}
 .btn.sm{padding:.6rem 1.15rem;font-size:.88rem}
@@ -126,6 +126,30 @@ footer a{color:var(--primary)}
 .sticky-book{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;justify-content:center}
 .sticky-book .btn{width:100%;box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
 
+/* mock booking panel (concept) */
+.booking{margin-top:22px;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--primary) 35%,var(--line));border-radius:calc(var(--radius) + 4px);padding:1.4rem 1.2rem;box-shadow:0 26px 50px -38px var(--primary)}
+.bk-head{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.bk-head h3{font-size:1.5rem}
+.bk-tag{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;background:var(--soft);color:var(--primary);border-radius:99px;padding:.3rem .8rem}
+.bk-step{margin-top:1.1rem}
+.bk-step>label,.bk-step>.bk-lab{display:block;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:.45rem}
+.booking select{width:100%;font:inherit;font-size:.98rem;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.bk-row{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.3rem;scrollbar-width:thin}
+.bk-day,.bk-slot{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:.55rem .8rem;text-align:center;line-height:1.25;white-space:nowrap}
+.bk-day small{display:block;font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.bk-day b{font-size:1.05rem}
+.bk-day[aria-pressed=true],.bk-slot[aria-pressed=true]{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.bk-day[aria-pressed=true] small{color:inherit;opacity:.8}
+.bk-day:disabled,.bk-slot:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.bk-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:.5rem}
+.bk-sum{margin-top:1.1rem;padding:.9rem 1rem;border-radius:12px;background:var(--soft);font-size:.92rem}
+.booking .btn{margin-top:1rem;width:100%}
+.booking .btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.bk-msg{margin-top:1rem;padding:1rem;border-radius:12px;border:1px dashed var(--primary);font-size:.92rem}
+.bk-msg a{color:var(--primary);font-weight:600}
+.bk-foot{font-size:.78rem;color:var(--muted);margin-top:.8rem}
+@media(min-width:760px){.booking{padding:1.8rem 2rem;max-width:720px}}
+
 @media(min-width:760px){
   nav ul{display:flex}.menu-btn,.mobile-menu{display:none!important}
   .hero{padding:72px 0 88px}
@@ -147,7 +171,7 @@ footer a{color:var(--primary)}
 </head>
 <body>
 <div class="top">
-  <div class="concept" role="note"><b>Concept</b><span>Unofficial concept by OPC Studio for Velvet Thistle Lash &amp; Brow. Not affiliated. Built from public information.</span><a href="mailto:takedown@example.com?subject=Concept%20mock-up%20for%20Velvet%20Thistle%20Lash%20&amp;%20Brow">Remove / contact</a></div>
+  <div class="concept" role="note"><b>Concept</b><span>Unofficial concept by OPC Studio for Velvet Thistle Lash &amp; Brow. Not affiliated. Built from public information.</span><a href="mailto:gvvwyc2x@mail.grokbot.com?subject=Concept%20mock-up%20for%20Velvet%20Thistle%20Lash%20&amp;%20Brow">Remove / contact</a></div>
   <header class="nav">
     <div class="wrap">
       <a class="wordmark" href="#top">Velvet Thistle Lash &amp; Brow<small>Islington</small></a>
@@ -210,6 +234,7 @@ footer a{color:var(--primary)}
       <div class="step"><h3>Pick a time</h3><p>Live availability from your booking system, 24 hours a day, including when you're mid-appointment.</p></div>
       <div class="step"><h3>Get confirmed</h3><p>An instant confirmation and a reminder, so fewer no-shows and fewer DMs to answer.</p></div>
     </div>
+
   </div>
 </section>
 
@@ -222,7 +247,7 @@ footer a{color:var(--primary)}
   <div class="wrap">
     <p><strong>Unofficial concept by OPC Studio for Velvet Thistle Lash &amp; Brow. Not affiliated. Built from public information.</strong></p>
     <p>This page is a free design concept and is not the website of Velvet Thistle Lash &amp; Brow. It was assembled only from information the business has made public. Prices, hours and details may be out of date or incorrect and are not an offer. Logos and names remain the property of their owners. This is a fictional business created only to demonstrate the mock-up process; any resemblance to a real business is coincidental.</p>
-    <p>Want it removed, or want to talk about a real version? <a href="mailto:takedown@example.com?subject=Concept%20mock-up%20for%20Velvet%20Thistle%20Lash%20&amp;%20Brow">takedown@example.com</a> – removed within 24 hours of any request.</p>
+    <p>Want it removed, or want to talk about a real version? <a href="mailto:gvvwyc2x@mail.grokbot.com?subject=Concept%20mock-up%20for%20Velvet%20Thistle%20Lash%20&amp;%20Brow">gvvwyc2x@mail.grokbot.com</a> – removed within 24 hours of any request.</p>
   </div>
 </footer>
 <div class="sticky-book"><a class="btn" href="https://example.com/book/velvet-thistle" target="_blank" rel="noopener">Book online</a></div>
@@ -231,6 +256,7 @@ footer a{color:var(--primary)}
   var b=document.querySelector('.menu-btn'),m=document.getElementById('mm');
   b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+
   var d=new Date().toLocaleDateString('en-GB',{weekday:'short',timeZone:'Europe/London'}).slice(0,3).toLowerCase();
   var r=document.querySelector('tr[data-d="'+d+'"]');if(r)r.className='today';
 })();
